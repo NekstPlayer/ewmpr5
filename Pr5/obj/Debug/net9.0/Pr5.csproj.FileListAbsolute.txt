@@ -1,0 +1,14 @@
+C:\Users\V110\source\repos\Pr5\Pr5\bin\Debug\net9.0\Pr5.exe
+C:\Users\V110\source\repos\Pr5\Pr5\bin\Debug\net9.0\Pr5.deps.json
+C:\Users\V110\source\repos\Pr5\Pr5\bin\Debug\net9.0\Pr5.runtimeconfig.json
+C:\Users\V110\source\repos\Pr5\Pr5\bin\Debug\net9.0\Pr5.dll
+C:\Users\V110\source\repos\Pr5\Pr5\bin\Debug\net9.0\Pr5.pdb
+C:\Users\V110\source\repos\Pr5\Pr5\obj\Debug\net9.0\Pr5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\V110\source\repos\Pr5\Pr5\obj\Debug\net9.0\Pr5.AssemblyInfoInputs.cache
+C:\Users\V110\source\repos\Pr5\Pr5\obj\Debug\net9.0\Pr5.AssemblyInfo.cs
+C:\Users\V110\source\repos\Pr5\Pr5\obj\Debug\net9.0\Pr5.csproj.CoreCompileInputs.cache
+C:\Users\V110\source\repos\Pr5\Pr5\obj\Debug\net9.0\Pr5.dll
+C:\Users\V110\source\repos\Pr5\Pr5\obj\Debug\net9.0\refint\Pr5.dll
+C:\Users\V110\source\repos\Pr5\Pr5\obj\Debug\net9.0\Pr5.pdb
+C:\Users\V110\source\repos\Pr5\Pr5\obj\Debug\net9.0\Pr5.genruntimeconfig.cache
+C:\Users\V110\source\repos\Pr5\Pr5\obj\Debug\net9.0\ref\Pr5.dll
